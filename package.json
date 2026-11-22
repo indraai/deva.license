@@ -73,7 +73,7 @@
   },
   "homepage": "https://indra.ai",
   "dependencies": {
-    "@indra.ai/deva": "^1.67.13"
+    "@indra.ai/deva": "^1.67.26"
   },
   "data": {
     "agent": {
