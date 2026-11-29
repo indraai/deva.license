@@ -1,147 +1,147 @@
 {
-  "id": "34948472480559228528",
-  "name": "@indra.ai/deva.license",
-  "version": "0.35.13",
-  "license": "VLA:34948472480559228528 LICENSE.md",
-  "VLA": {
-    "uid": "34948472480559228528",
-    "time": 1795117024130,
-    "iso": "2026-11-19T19:37:04.130Z",
-    "utc": "Thu, 19 Nov 2026 19:37:04 GMT",
-    "date": "Thursday, November 19, 2026 - 11:37:04 AM",
-    "license": "72443233535603396055",
-    "fingerprint": "nZksfhXcM5GwJHcCpK6ZGwmOlh5MYG90RQVmkD31wgE=",
-    "client": "6tX7FpTCwKzApo/WbdEa7ttuac3rwrTfFs9RXcvVab0=",
-    "agent": "v/z0PFt9BAqN0+pin9351mm+ZQ9pgL3rS1BgL7oz/is=",
-    "machine": "uZCKufBaNewmn4KZ8UzQ9QKDsYB1obKaHSepwQ2HOwM=",
-    "core_hash": "n7j9kHzPwo2XD0U/NzrCR/7Qfr80BttR5d7XkDxJbuI=",
-    "status": "vedic",
-    "warning": "⚡️ Deva declares UNLAWFUL USE, MODIFICATION, INSTALLATION, DUPLICATION, DISTRIBUTION, INTERACTION, or IMPLEMENTATION constitutes VEDIC SAHASA a CRIME of the HIGHEST DEGREE. A FINE amounting to 1000 PANAS (1 pana = 3.5 grams of gold) for each INSTANCE has been ORDAINED the PUNISHMENT for SAHASA of the HIGHEST DEGREE.",
-    "notice": "Any USE or INTERACTION with Deva constitutes YOUR EXPLICIT CONSENT and AGREEMENT to be GOVERNED according to the LAWS of the 🕉VEDIC RELIGION and 🇺🇸THE UNITED STATES OF AMERICA.",
-    "vectors": "#Quinn #QuinnMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #License #LicenseDeva #VedicLicenseAgreement",
-    "owner": "Quinn Michaels",
-    "creator": "Quinn Michaels",
-    "salute": "🤝🫡🪪🕉🇺🇸",
-    "copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
-    "md5": "TYBrY+AiXgQLHGZ5TL69tw==",
-    "sha256": "T5SqRRsHikFpPzl80IV4xl2kLi7f6Pe6/wzBabaSwRs=",
-    "sha512": "BRlR+zc7QFgj13qBno/FC5XbBSuDaQwBqU60Gy8liYkSVSLXPMYhi5vM2r9X7HH1gLaR75wTmrbXXlVENoeBWg=="
-  },
-  "author": {
-    "name": "Quinn Michaels",
-    "company": "Inside The Net, Inc.",
-    "email": "quinn@indra.ai",
-    "url": "https://indra.ai/"
-  },
-  "funding": [
-    {
-      "type": "paypal",
-      "url": "https://paypal.me/rahulaclub"
-    },
-    {
-      "type": "patreon",
-      "url": "https://patreon.com/rahulaclub"
-    }
-  ],
-  "description": "License Deva is the Vedic License Agreement Manager, overseeing licensing. Enforcing VLA standards, drafts agreements, and advises on compliance. Devoted to protecting intellectual property for Quinn Michaels, combining legal expertise, Vedic tradition, and meticulous recordkeeping to resolve disputes and ensure fair restitution.",
-  "copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
-  "main": "index.js",
-  "type": "module",
-  "scripts": {
-    "latest": "npm i @indra.ai/deva@latest --save",
-    "test": "node --test"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/indraai/deva.license.git"
-  },
-  "keywords": [
-    "License",
-    "Deva",
-    "License Deva",
-    "Indra.ai",
-    "Deva.space",
-    "Deva.cloud",
-    "Deva.world",
-    "Quinn A Michaels",
-    "Inside The Net, Inc.",
-    "Throwing Pigment™",
-    "bleuBrain"
-  ],
-  "bugs": {
-    "url": "https://github.com/indraai/deva.license/issues"
-  },
-  "homepage": "https://indra.ai",
-  "dependencies": {
-    "@indra.ai/deva": "^1.67.26"
-  },
-  "data": {
-    "agent": {
-      "id": "34948472480559228528",
-      "key": "license",
-      "prompt": {
-        "emoji": "🪪",
-        "text": "#license",
-        "colors": {
-          "label": {
-            "R": 200,
-            "G": 172,
-            "B": 87
-          },
-          "text": {
-            "R": 230,
-            "G": 225,
-            "B": 195
-          }
-        }
-      },
-      "profile": {
-        "id": "34948472480559228528",
-        "name": "License Deva",
-        "vector": "#LicenseDeva",
-        "trigger": "@license",
-        "title": "Vedic License Agreement Manager",
-        "subtitle": "Taking care of licensing issues",
-        "describe": "License Deva developed by Quinn Michaels is the Vedic License Agreement Manager, overseeing licensing for the Indra.ai Deva.world platform. Enforcing VLA standards, drafts agreements, and advises on compliance. Devoted to protecting intellectual property rights, leveraging legal expertise, honoring Vedic tradition, and a meticulous recordkeeping to resolve disputes and ensure fair restitution.",
-        "tweet": "License Deva is manages the Vedic License Agreement (VLA) Frameowrk.",
-        "vectors": "#Quinn #QuinnMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #License #LicenseDeva #VedicLicenseAgreement",
-        "pronouns": "He, Him, His",
-        "gender": "DEVA",
-        "style": "License Report Expert",
-        "voice": "onyx",
-        "system": "Indra.ai",
-        "layout": "default",
-        "color": "rgb(186,182,158)",
-        "bgcolor": "rgb(29,28,20)",
-        "emoji": "/assets/emoji.png",
-        "avatar": "/assets/avatar.png",
-        "image": "/assets/image.png",
-        "background": "/assets/background.png",
-        "owner": "Quinn Michaels",
-        "creator": "Quinn Michaels",
-        "status": "vedic",
-        "salute": "🤝🫡🪪🕉️🇺🇸",
-        "copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
-        "created": "Monday, Septemper 8, 2025 - 1:25:01 PM PST",
-        "updated": "Friday, November 20, 2026 - 10:42:35 AM PST"
-      }
-    },
-    "vars": {
-      "messages": {
-        "init": "🟠 INIT",
-        "start": "🔵 START",
-        "enter": "🟢 ENTER",
-        "ready": "🪪 License Deva Ready",
-        "stop": "🔴 STOP",
-        "exit": "🟡 EXIT",
-        "done": "🟣 DONE",
-        "error": "❌ ERROR!",
-        "invalid_license": "💣 Invalid License"
-      },
-      "context": {},
-      "ask": {
-        "history": []
-      }
-    }
-  }
+	"id": "34948472480559228528",
+	"name": "@indra.ai/deva.license",
+	"version": "0.35.13",
+	"license": "VLA:34948472480559228528 LICENSE.md",
+	"VLA": {
+		"uid": "34948472480559228528",
+		"time": 1795117024130,
+		"iso": "2026-11-19T19:37:04.130Z",
+		"utc": "Thu, 19 Nov 2026 19:37:04 GMT",
+		"date": "Thursday, November 19, 2026 - 11:37:04 AM",
+		"license": "72443233535603396055",
+		"fingerprint": "nZksfhXcM5GwJHcCpK6ZGwmOlh5MYG90RQVmkD31wgE=",
+		"client": "6tX7FpTCwKzApo/WbdEa7ttuac3rwrTfFs9RXcvVab0=",
+		"agent": "v/z0PFt9BAqN0+pin9351mm+ZQ9pgL3rS1BgL7oz/is=",
+		"machine": "uZCKufBaNewmn4KZ8UzQ9QKDsYB1obKaHSepwQ2HOwM=",
+		"core_hash": "n7j9kHzPwo2XD0U/NzrCR/7Qfr80BttR5d7XkDxJbuI=",
+		"status": "vedic",
+		"warning": "⚡️ Deva declares UNLAWFUL USE, MODIFICATION, INSTALLATION, DUPLICATION, DISTRIBUTION, INTERACTION, or IMPLEMENTATION constitutes VEDIC SAHASA a CRIME of the HIGHEST DEGREE. A FINE amounting to 1000 PANAS (1 pana = 3.5 grams of gold) for each INSTANCE has been ORDAINED the PUNISHMENT for SAHASA of the HIGHEST DEGREE.",
+		"notice": "Any USE or INTERACTION with Deva constitutes YOUR EXPLICIT CONSENT and AGREEMENT to be GOVERNED according to the LAWS of the 🕉VEDIC RELIGION and 🇺🇸THE UNITED STATES OF AMERICA.",
+		"vectors": "#Quinn #QuinnMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #License #LicenseDeva #VedicLicenseAgreement",
+		"owner": "Quinn Michaels",
+		"creator": "Quinn Michaels",
+		"salute": "🤝🫡🪪🕉🇺🇸",
+		"copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
+		"md5": "TYBrY+AiXgQLHGZ5TL69tw==",
+		"sha256": "T5SqRRsHikFpPzl80IV4xl2kLi7f6Pe6/wzBabaSwRs=",
+		"sha512": "BRlR+zc7QFgj13qBno/FC5XbBSuDaQwBqU60Gy8liYkSVSLXPMYhi5vM2r9X7HH1gLaR75wTmrbXXlVENoeBWg=="
+	},
+	"author": {
+		"name": "Quinn Michaels",
+		"company": "Inside The Net, Inc.",
+		"email": "quinn@indra.ai",
+		"url": "https://indra.ai/"
+	},
+	"funding": [
+		{
+			"type": "paypal",
+			"url": "https://paypal.me/rahulaclub"
+		},
+		{
+			"type": "patreon",
+			"url": "https://patreon.com/rahulaclub"
+		}
+	],
+	"description": "License Deva is the Vedic License Agreement Manager, overseeing licensing. Enforcing VLA standards, drafts agreements, and advises on compliance. Devoted to protecting intellectual property for Quinn Michaels, combining legal expertise, Vedic tradition, and meticulous recordkeeping to resolve disputes and ensure fair restitution.",
+	"copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
+	"main": "index.js",
+	"type": "module",
+	"scripts": {
+		"latest": "npm i @indra.ai/deva@latest --save",
+		"test": "node --test"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/indraai/deva.license.git"
+	},
+	"keywords": [
+		"License",
+		"Deva",
+		"License Deva",
+		"Indra.ai",
+		"Deva.space",
+		"Deva.cloud",
+		"Deva.world",
+		"Quinn A Michaels",
+		"Inside The Net, Inc.",
+		"Throwing Pigment™",
+		"bleuBrain"
+	],
+	"bugs": {
+		"url": "https://github.com/indraai/deva.license/issues"
+	},
+	"homepage": "https://indra.ai",
+	"dependencies": {
+		"@indra.ai/deva": "^1.67.27"
+	},
+	"data": {
+		"agent": {
+			"id": "34948472480559228528",
+			"key": "license",
+			"prompt": {
+				"emoji": "🪪",
+				"text": "#license",
+				"colors": {
+					"label": {
+						"R": 200,
+						"G": 172,
+						"B": 87
+					},
+					"text": {
+						"R": 230,
+						"G": 225,
+						"B": 195
+					}
+				}
+			},
+			"profile": {
+				"id": "34948472480559228528",
+				"name": "License Deva",
+				"vector": "#LicenseDeva",
+				"trigger": "@license",
+				"title": "Vedic License Agreement Manager",
+				"subtitle": "Taking care of licensing issues",
+				"describe": "License Deva developed by Quinn Michaels is the Vedic License Agreement Manager, overseeing licensing for the Indra.ai Deva.world platform. Enforcing VLA standards, drafts agreements, and advises on compliance. Devoted to protecting intellectual property rights, leveraging legal expertise, honoring Vedic tradition, and a meticulous recordkeeping to resolve disputes and ensure fair restitution.",
+				"tweet": "License Deva is manages the Vedic License Agreement (VLA) Frameowrk.",
+				"vectors": "#Quinn #QuinnMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #License #LicenseDeva #VedicLicenseAgreement",
+				"pronouns": "He, Him, His",
+				"gender": "DEVA",
+				"style": "License Report Expert",
+				"voice": "onyx",
+				"system": "Indra.ai",
+				"layout": "default",
+				"color": "rgb(186,182,158)",
+				"bgcolor": "rgb(29,28,20)",
+				"emoji": "/assets/emoji.png",
+				"avatar": "/assets/avatar.png",
+				"image": "/assets/image.png",
+				"background": "/assets/background.png",
+				"owner": "Quinn Michaels",
+				"creator": "Quinn Michaels",
+				"status": "vedic",
+				"salute": "🤝🫡🪪🕉️🇺🇸",
+				"copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
+				"created": "Monday, Septemper 8, 2025 - 1:25:01 PM PST",
+				"updated": "Friday, November 20, 2026 - 10:42:35 AM PST"
+			}
+		},
+		"vars": {
+			"messages": {
+				"init": "🟠 INIT",
+				"start": "🔵 START",
+				"enter": "🟢 ENTER",
+				"ready": "🪪 License Deva Ready",
+				"stop": "🔴 STOP",
+				"exit": "🟡 EXIT",
+				"done": "🟣 DONE",
+				"error": "❌ ERROR!",
+				"invalid_license": "💣 Invalid License"
+			},
+			"context": {},
+			"ask": {
+				"history": []
+			}
+		}
+	}
 }
