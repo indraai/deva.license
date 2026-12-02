@@ -54,7 +54,7 @@ License Deva reads the `license` feature from the client you pass to `init()`. T
 				"copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
 				"md5": "EgAdkJSagk0YuB05MmA62g==",
 				"sha256": "mAdMtoWR0R+aenakHImm4Mqad5M2TYLm734zRi8ucRw=",
-				"sha512": "OrqQYj24ZKFOCSmGkd+3bVlfPRgM0J/1lINuvSJqcuie2LGrvMKoYsrRcF7uGK8CyCat40VwbCAsSAwH902J5w=="		
+				"sha512": "OrqQYj24ZKFOCSmGkd+3bVlfPRgM0J/1lINuvSJqcuie2LGrvMKoYsrRcF7uGK8CyCat40VwbCAsSAwH902J5w=="
 			}
 		}
 	}
@@ -74,7 +74,7 @@ const data = await LicenseDeva.init(structuredClone(Client.DATA));
 console.log(data.id.uid);
 ```
 
-When the check passes, License Deva walks start, enter, done and ready, and prompts `🪪 License Deva Ready > VLA:72443233535603396055`.
+When the check passes, License Deva walks start, enter, done and ready, and prompts `🪪 License Deva Ready > VLA:57822198268335481054`.
 
 ## When License Deva stops
 
