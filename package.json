@@ -71,7 +71,16 @@
 	"bugs": {
 		"url": "https://github.com/indraai/deva.license/issues"
 	},
-	"homepage": "https://indra.ai",
+	"homepage": "https://deva.world/devas/license",
+	"eslintConfig": {
+		"parserOptions": {
+			"ecmaVersion": 6
+		}
+	},
+	"engines": {
+		"npm": ">=9.5.1",
+		"node": ">=22"
+	},
 	"dependencies": {
 		"@indra.ai/deva": "^1.68.4"
 	},
