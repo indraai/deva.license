@@ -1,6 +1,6 @@
 # License Deva
 
-[![npm](https://img.shields.io/npm/v/@indra.ai/deva)](https://www.npmjs.com/package/@indra.ai/deva.license) [![Tests](https://github.com/indraai/deva.license/actions/workflows/test.yml/badge.svg)](https://github.com/indraai/deva/actions/workflows/test.yml)
+[![npm](https://img.shields.io/npm/v/@indra.ai/deva.license)](https://www.npmjs.com/package/@indra.ai/deva.license) [![Tests](https://github.com/indraai/deva.license/actions/workflows/test.yml/badge.svg)](https://github.com/indraai/deva.license/actions/workflows/test.yml)
 
 License Deva is the Vedic License Agreement Manager for Deva.world. When it starts, it checks the agent VLA your client supplies against the VLA in its own `package.json`. It only comes online if the two match.
 
