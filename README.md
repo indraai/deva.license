@@ -33,12 +33,12 @@ License Deva reads the `license` feature from the client you pass to `init()`. T
 		"global": [],
 		"devas": {
 			"license": {
-				"uid": "34948472480559228528",
+				"uid": "57822198268335481054",
 				"time": 1795117024130,
 				"iso": "2026-11-19T19:37:04.130Z",
 				"utc": "Thu, 19 Nov 2026 19:37:04 GMT",
-				"date": "Thursday, November 19, 2026 - 11:37:04 AM",
-				"license": "34948472480559228528",
+				"date": "Wednesday, December 2, 2026 - 6:03:16 AM",
+				"license": "57822198268335481054",
 				"fingerprint": "nZksfhXcM5GwJHcCpK6ZGwmOlh5MYG90RQVmkD31wgE=",
 				"client": "6tX7FpTCwKzApo/WbdEa7ttuac3rwrTfFs9RXcvVab0=",
 				"agent": "v/z0PFt9BAqN0+pin9351mm+ZQ9pgL3rS1BgL7oz/is=",
@@ -109,5 +109,5 @@ The tests use the stub client in `data/client.json`. `index.test.js` checks that
 
 Copyright ©2000-2026 Quinn Michaels; All rights reserved.  
 Owner Signature Required For Lawful Use.  
-Distributed under VLA:34948472480559228528 LICENSE.md  
-Thursday, November 19, 2026 - 11:37:04 AM PST
+Distributed under VLA:57822198268335481054 LICENSE.md  
+Wednesday, December 2, 2026 - 6:03:16 AM PST
