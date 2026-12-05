@@ -6,7 +6,7 @@ License Deva is the Vedic License Agreement Manager for Deva.world. When it star
 
 ## What you need
 
-- Node.js and npm, the same versions the [Deva Core Guide](https://deva.world/guide/) uses.
+- Node.js with npm. License Deva's `package.json` sets `"node": ">=22"` and `"npm": ">=9.5.1"`. Deva Core declares `"node": ">=22"` and `"npm": ">=9.5.1"` in its own `package.json`.
 - A project with `"type": "module"` in its `package.json`.
 
 ## Install
@@ -38,16 +38,22 @@ License Deva reads the `license` feature from the client you pass to `init()`. T
 }
 ```
 
-- `devas.license` is the agent VLA. Put the full `VLA` object from this package's `package.json` here. The short form above only shows where it goes.
+- `devas.license` is the agent VLA. The short form above only shows where it goes. It must be the full `VLA` object from this package's `package.json`, for example:
+
+```js
+import pkg from '@indra.ai/deva.license/package.json' with {type:'json'};
+
+const devas = {license: pkg.VLA}; // goes in features.license.devas
+```
+
 - The check compares the sha256 of the whole object, so every field has to match exactly.
 
 ## Load it
 
 ```js
 import LicenseDeva from '@indra.ai/deva.license';
-import Client from './data/client.json' with {type:'json'};
 
-const data = await LicenseDeva.init(structuredClone(Client.DATA));
+const data = await LicenseDeva.init(client); // client data provided by your loader
 console.log(data.id.uid);
 ```
 
@@ -70,7 +76,7 @@ A stopped Deva can start again. Call `init()` again with a client whose license 
 npm test
 ```
 
-The tests use the stub client in `data/client.json`. `index.test.js` checks that License Deva builds as a Deva, carries no leftover placeholders, walks to ready, matches its agent data, trims text in its utils, and stops through the full chain. `license.test.js` checks that a bad VLA is refused. It runs in its own file because a refused license stops the Deva for good.
+The tests build a stub client in code from the core VLA in `@indra.ai/deva/package.json` and the VLA in this package's `package.json`, so no client file is needed. `index.test.js` runs 7 tests. They check that License Deva builds as a Deva and waits offline before init, carries no leftover placeholders, walks to ready and prompts the ready message, matches its agent data, trims text in its utils, stops through the full chain, and refuses to start with a bad agent VLA. The refusal test loads a fresh License Deva instance so it starts from a clean state.
 
 ## Files
 
@@ -78,11 +84,10 @@ The tests use the stub client in `data/client.json`. `index.test.js` checks that
 | --- | --- |
 | `index.js` | The License Deva. |
 | `package.json` | Package info, the package VLA and the agent data under `data`. |
-| `data/client.json` | Stub client for the tests. |
 | `feature/methods.js` | License feature methods for the client feature loader. |
 | `help/main.feecting` | The main help page and the License block. |
 | `help/corpus.feecting` | The help corpus. |
-| `index.test.js`, `license.test.js` | The tests. |
+| `index.test.js` | The tests. |
 
 Copyright ©2000-2026 Quinn Michaels; All rights reserved.  
 Owner Signature Required For Lawful Use.  

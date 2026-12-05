@@ -12,7 +12,7 @@ const {agent,vars} = pkg.data;
 
 // set the __dirname
 import {dirname} from 'node:path';
-import {fileURLToPath} from 'node:url';    
+import {fileURLToPath} from 'node:url';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
 const info = {

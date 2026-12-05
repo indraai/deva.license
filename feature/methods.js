@@ -5,7 +5,7 @@
 // Distributed under VLA:57822198268335481054 LICENSE.md
 // Wednesday, December 2, 2026 - 6:03:16 AM PST
 
-// Feature methods are initalized through the interface feature method loader.
+// Feature methods are initialized through the interface feature method loader.
 
 export default {
 	async license(packet) {
