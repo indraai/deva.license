@@ -49,10 +49,5 @@ const LicenseDeva = new Deva({
     this.prompt(`${this.vars.messages.ready} > VLA:${VLA.uid}`);
     return resolve(data); // resolve data.
   },
-  onError(err, data, reject) {
-    this.prompt(this.vars.messages.error);
-    console.log(err);
-    return reject ? reject(err) : Promise.reject(err);
-  },
 });
 export default LicenseDeva

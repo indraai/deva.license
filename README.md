@@ -32,30 +32,7 @@ License Deva reads the `license` feature from the client you pass to `init()`. T
 		"concerns": [],
 		"global": [],
 		"devas": {
-			"license": {
-				"uid": "57822198268335481054",
-				"time": 1796220196764,
-				"iso": "2026-12-02T14:03:16.764Z",
-				"utc": "Wed, 02 Dec 2026 14:03:16 GMT",
-				"date": "Wednesday, December 2, 2026 - 6:03:16 AM",
-				"license": "34948472480559228528",
-				"fingerprint": "2z5/QJEAgkq1tM8MUW4Rvu/nAoIFQutY0m81R4QnSYE=",
-				"client": "0S+OaSZdPWP21+trZakD9WK7j/qQuS691Lw5r0jEGDE=",
-				"agent": "nJCa4yJAQOLtusCoXpoJVQa2S+xlRmvhM8sH6OGitmU=",
-				"machine": "8pCJT/pdoDLZ7Qj3LTdk3/Pux/Pnl2LB4ZSeSCeo0QY=",
-				"core_hash": "N8ANZks5rrFXZ0tyR3WcDqjBRKi8EKkjUDy5kvvPUCM=",
-				"status": "vedic",
-				"warning": "⚡️ Deva declares UNLAWFUL USE, MODIFICATION, INSTALLATION, DUPLICATION, DISTRIBUTION, INTERACTION, or IMPLEMENTATION constitutes VEDIC SAHASA a CRIME of the HIGHEST DEGREE. A FINE amounting to 1000 PANAS (1 pana = 3.5 grams of gold) for each INSTANCE has been ORDAINED the PUNISHMENT for SAHASA of the HIGHEST DEGREE.",
-				"notice": "Any USE or INTERACTION with Deva constitutes YOUR EXPLICIT CONSENT and AGREEMENT to be GOVERNED according to the LAWS of the 🕉VEDIC RELIGION and 🇺🇸THE UNITED STATES OF AMERICA.",
-				"vectors": "#Quinn #QuinnMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #License #LicenseDeva #VedicLicenseAgreement",
-				"owner": "Quinn Michaels",
-				"creator": "Quinn Michaels",
-				"salute": "🤝🫡🪪🕉🇺🇸",
-				"copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
-				"md5": "EgAdkJSagk0YuB05MmA62g==",
-				"sha256": "mAdMtoWR0R+aenakHImm4Mqad5M2TYLm734zRi8ucRw=",
-				"sha512": "OrqQYj24ZKFOCSmGkd+3bVlfPRgM0J/1lINuvSJqcuie2LGrvMKoYsrRcF7uGK8CyCat40VwbCAsSAwH902J5w=="
-			}
+			"license": {"uid": "57822198268335481054"}
 		}
 	}
 }
