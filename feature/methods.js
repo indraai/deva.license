@@ -6,10 +6,4 @@
 // Wednesday, December 2, 2026 - 6:03:16 AM PST
 
 // Feature methods are initialized through the interface feature method loader.
-
-export default {
-	async license(packet) {
-		const license = 'Not Working'; // stub for later global license check method
-		return license;
-	},
-};
+export default {};
